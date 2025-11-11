@@ -1,0 +1,37 @@
+body{
+    background-color: #fffafc;
+    text-align: center;
+    color: #333;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0%;
+    padding: 0%;
+}
+header{
+    color: white;
+    background-color: #2c003e;
+    padding: 30px;
+}
+.services,.gallery,.contact{ padding: 30px 15px;
+
+}
+ul{
+    list-style: none;
+    padding: 0%;
+}
+images img{
+    border-radius: 8px;
+    box-shadow: 0
+    4 8px rgba(0,0,0,0.2);
+}
+b btn{
+    display:inline-block
+    margin: top 15px;
+    background: color #25d366;
+    color: white;
+}
+
+footer{
+    background-color: #eee;
+    padding: 10px;
+    font-size: 0,9em;
+}
